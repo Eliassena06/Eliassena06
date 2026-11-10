@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">know a little about me.<br><br><br>📌Front-end - Back-end<br>📚 Currently in 3rd period<br>🎯 Working with PHP, JavaScript, React<br>🎲 I intend to become a full stack developer</p>
+<p align="left">know a little about me.<br><br><br>📌Front-end - Back-end<br>📚 Currently in 4rd period<br>🎯 Working with PHP, JavaScript, React<br>🎲 I intend to become a full stack developer</p>
 
 ###
 
